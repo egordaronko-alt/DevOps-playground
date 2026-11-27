@@ -11,10 +11,15 @@
             "id": "1ba78312f8d30f1d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/plugins/obsidian-git/styles.css",
+                "bFile": ".obsidian/plugins/obsidian-git/styles.css",
+                "aRef": "HEAD",
+                "bRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: styles.css  (Index)"
             }
           }
         ]
@@ -79,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -194,6 +200,6 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "a18f8c63b5be96f2",
+  "active": "1ba78312f8d30f1d",
   "lastOpenFiles": []
 }
