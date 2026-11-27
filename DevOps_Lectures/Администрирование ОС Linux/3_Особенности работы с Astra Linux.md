@@ -7,11 +7,11 @@
 Три реализации:
 - Astra Linux Common Edition - общего назначения
 - Astra Linux Special Edition - с графикой
-![[Pasted image 20260925220549.png|522]]
-![[Pasted image 20260925222120.png|522]]
-![[Pasted image 20260925222130.png|522]]
-![[Pasted image 20260925222713.png|522]]
-![[Pasted image 20260925222756.png|525]]
+![Скриншот|522](../Pictures/Pasted%20image%2020260925220549.png)
+![Скриншот|522](../Pictures/Pasted%20image%2020260925222120.png)
+![Скриншот|522](../Pictures/Pasted%20image%2020260925222130.png)
+![Скриншот|522](../Pictures/Pasted%20image%2020260925222713.png)
+![Скриншот|525](../Pictures/Pasted%20image%2020260925222756.png)
 - Astra Linux Common Server - без графики
 
 # Системные утилиты и программы:
@@ -19,17 +19,17 @@
 >Fly-DM
 ### Системные программы:
 - утилиты настройки
-![[Pasted image 20260925224006.png|219]]
+![Скриншот|219](../Pictures/Pasted%20image%2020260925224006.png)
 - системные утилиты
-![[Pasted image 20260925224037.png|302]]
+![Скриншот|302](../Pictures/Pasted%20image%2020260925224037.png)
 - утилиты рабочего стола
 - утилиты разработки
 - мультимедийные настройки
 - научные утилиты
 # Безопасность Astra Linux
-![[Pasted image 20260925224055.png|379]]
-![[Pasted image 20260925224202.png|380]]
-![[Pasted image 20260925224217.png|381]]
+![Скриншот|379](../Pictures/Pasted%20image%2020260925224055.png)
+![Скриншот|380](../Pictures/Pasted%20image%2020260925224202.png)
+![Скриншот|381](../Pictures/Pasted%20image%2020260925224217.png)
 
 
 

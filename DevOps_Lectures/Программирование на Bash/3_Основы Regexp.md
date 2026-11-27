@@ -1,25 +1,25 @@
 >Regexp - язык поиска и манипуляций с подстроками в тексте
 
-![[Pasted image 20261003005423.png|342]]
+![Скриншот|342](../Pictures/Pasted%20image%2020261003005423.png)
 [A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}
 \+ - выступает как "любое количество символов в скобках перед ним"
 
 ^ - начало строки
 $ - конец строки
-![[Pasted image 20261003181745.png]]
+![Скриншот](../Pictures/Pasted%20image%2020261003181745.png)
 
 ## Механизмы Regexp
-![[Pasted image 20261003181846.png|385]]
+![Скриншот|385](../Pictures/Pasted%20image%2020261003181846.png)
 
 ## Поиск текста с grep
 
 >grep -E 'gegexp' file
 
-![[Pasted image 20261004150544.png|455]]
+![Скриншот|455](../Pictures/Pasted%20image%2020261004150544.png)
 
 ## tail -f /var/log/syslog | grep -E "\\] \[0-9]{3} new objects"
 
-![[Pasted image 20261004151853.png]]
+![Скриншот](../Pictures/Pasted%20image%2020261004151853.png)
 
 ## Редактор текста sed
 
@@ -36,7 +36,7 @@ sed 'pattern/d' - удаляет строки, содержащие символ
 если после -i указать текст, будет создан бэкап
 
 Рассмотрим содержимое файла tech.txt
-![[Pasted image 20261004154409.png|341]]
+![Скриншот|341](../Pictures/Pasted%20image%2020261004154409.png)
 
 Выполним замену php на python:
 cat tech.txt | sed 's/php/python/g'
@@ -44,69 +44,69 @@ cat tech.txt | sed 's/php/python/g'
 Удалим строки, которые не начинаются с цифр:
 sed -E 's/\^\[^0-9]/d'
 
- ![[Pasted image 20261004154755.png|466]]
+ ![Скриншот|466](../Pictures/Pasted%20image%2020261004154755.png)
 
 ## Утилита awk
 Выводим с помощью awk столбец №11 который не влез через пробел
-![[Pasted image 20261004160827.png|493]]
-![[Pasted image 20261004161055.png|491]]
+![Скриншот|493](../Pictures/Pasted%20image%2020261004160827.png)
+![Скриншот|491](../Pictures/Pasted%20image%2020261004161055.png)
 
 Вывод 1 6 и 5 столбца из файла passwd, где разделителем является :
 -F: - указывает что разделитель в строке является :
 cat /etc/passwd | awk -F: '{ print $1,$6,$5}'
 
 
-![[Pasted image 20261004161403.png|496]]
+![Скриншот|496](../Pictures/Pasted%20image%2020261004161403.png)
 
 
 cat /etc/passwd | awk -F: =='BEGIN{OFS=" -- "}{ print $1,$6,$5}'==
 
 BEGIN{OFS=" -- "} - Указывает разделитель в строках
 
-![[Pasted image 20261004161713.png|529]]
+![Скриншот|529](../Pictures/Pasted%20image%2020261004161713.png)
 
 ps aux | awk '{ if ($2 < 90000) print $1,$2}'
-![[Pasted image 20261004164048.png|326]]
+![Скриншот|326](../Pictures/Pasted%20image%2020261004164048.png)
 
 Вывод средних значений load average:
 cat /proc/loadavg | awk '{i=1;sum=0; while (i<4) { sum+=$i; i++ } print $sum/3}'
 
-![[Pasted image 20261004164114.png|330]]
+![Скриншот|330](../Pictures/Pasted%20image%2020261004164114.png)
 
 >Вывод кодов ответа:
 
 tail access.log | awk '{print $9}'
 
-![[Pasted image 20261004164754.png|435]]
+![Скриншот|435](../Pictures/Pasted%20image%2020261004164754.png)
 
 tail access.log | awk '{print $9}' ==| sort | uniq== - уникальные строки
 
-![[Pasted image 20261004164834.png|432]]
+![Скриншот|432](../Pictures/Pasted%20image%2020261004164834.png)
 
 >Подведем статистику по количеству кодов
 
 tail access.log | awk '{print $9}' | sort | ==uniq -с==
 
-![[Pasted image 20261004164852.png|435]]
+![Скриншот|435](../Pictures/Pasted%20image%2020261004164852.png)
 
 ## Рассмотрим скрипт awk_script:
 less tcpdump.txt 
-![[Pasted image 20261004181448.png|550]]
+![Скриншот|550](../Pictures/Pasted%20image%2020261004181448.png)
 
 зайдем в содержимое скрипта awk_script и посмотрим:
-![[Pasted image 20261004165042.png]]
+![Скриншот](../Pictures/Pasted%20image%2020261004165042.png)
 
 gensub - производит замену аналогично sed
 \\.\[a-z0-9]+$ - тот текст, который мы ищем
 "" - текст на который мы хотим заменить найденное выражение
 "g" - опция глобал, аналогично sed
 $3 - текст, который мы будем производить замену (столбец)
-![[Pasted image 20261004165544.png]]
-![[Pasted image 20261004165603.png|198]]
+![Скриншот](../Pictures/Pasted%20image%2020261004165544.png)
+![Скриншот|198](../Pictures/Pasted%20image%2020261004165603.png)
 мы получили имя сервера, направление трафика > и имя сервера к которому идет пакет
 
 >потом мы отсортировали по уникальным и по количеству с помощью sort и unic -c
 
-![[Pasted image 20261004165723.png]]
+![Скриншот](../Pictures/Pasted%20image%2020261004165723.png)
 
 
