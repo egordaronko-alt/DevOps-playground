@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "72a164b3acbbc948",
+        "id": "49cad3a6ff618159",
         "type": "tabs",
         "children": [
           {
-            "id": "0d9bec918c2903a2",
+            "id": "1ba78312f8d30f1d",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -75,12 +75,11 @@
               "title": "Закладки"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 215.5
+    "width": 200
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -165,8 +164,19 @@
               "icon": "lucide-list",
               "title": "Структура"
             }
+          },
+          {
+            "id": "a18f8c63b5be96f2",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -184,6 +194,6 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "d55a74bdd6a4d570",
+  "active": "a18f8c63b5be96f2",
   "lastOpenFiles": []
 }
