@@ -302,7 +302,15 @@
   "linterLocale": "system-default",
   "logLevel": "ERROR",
   "lintCommands": [],
-  "customRegexes": [],
+  "customRegexes": [
+    {
+      "label": "Fix Obsidian images for GitHub",
+      "find": "!\\[\\[(?:.*/)?([^/]+?)(?:\\|.*?)?\\]\\]",
+      "flags": "gm",
+      "replace": "![Скриншот](../Pictures/$1)",
+      "enabled": true
+    }
+  ],
   "commonStyles": {
     "aliasArrayStyle": "single-line",
     "tagArrayStyle": "single-line",
