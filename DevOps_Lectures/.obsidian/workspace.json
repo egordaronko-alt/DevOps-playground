@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "23a570da27ad98a4",
+    "type": "split",
+    "children": [
+      {
+        "id": "86a74c22d4ab601d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b28f6105c6b372f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Виртуализация и облачные решения/2_Docker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2_Docker"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e814a712462eb26b",
+    "type": "split",
+    "children": [
+      {
+        "id": "5400ec20095b07eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b88593380532061",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "587236f42e07216b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "c3573a70b72590f7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "f300c37b81327f6a",
+    "type": "split",
+    "children": [
+      {
+        "id": "19354accadac7205",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "689917d5d3b92c37",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Виртуализация и облачные решения/Виртуализация и облачные решения. AWS, GCP, Openstack.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "a5af420c10d688a5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Администрирование ОС Linux.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Администрирование ОС Linux"
+            }
+          },
+          {
+            "id": "8d15c1f4a4ba3eef",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "a713d6fc9ee8de1c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "6c7e02b5c3fbbec9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Администрирование ОС Linux.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Администрирование ОС Linux"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "0b28f6105c6b372f",
+  "lastOpenFiles": [
+    "Pictures/Добро пожаловать.md",
+    "Pictures/Без названия.base",
+    "Pictures/код возврата.md",
+    "Pictures/Администрирование ОС Linux.md",
+    "Pictures/Pasted image 20261124211924.png",
+    "Pictures/Pasted image 20261124214653.png",
+    "Pictures/Pasted image 20261125201419.png",
+    "Pictures/Pasted image 20261124214406.png",
+    "Pictures/Pasted image 20261124211003.png",
+    "Pictures/Pasted image 20261124212349.png",
+    "Pictures/Pasted image 20261124205758.png",
+    "Pictures/Pasted image 20261124211133.png",
+    "Pictures/Pasted image 20261122212110.png",
+    "Pictures/Pasted image 20261124205525.png",
+    "Pictures/2026-09-16.md",
+    "Pictures",
+    "Сеть, сетевые протоколы/Как происходит подключение к домашнему WIFI.md",
+    "Сеть, сетевые протоколы/6_IPv6.md",
+    "Сеть, сетевые протоколы/5_NAT.md",
+    "Сеть, сетевые протоколы/4_Транспортный уровень L4 в модели OSI.md",
+    "Сеть, сетевые протоколы/3_Сетевой уровень L3 в модели OSI.md",
+    "Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
+    "Сеть, сетевые протоколы/1_Теоретические основы сети.md",
+    "Программирование на Bash/5_Разбор скриптов и их написание.md",
+    "Программирование на Bash/4_Просмотр текстовых файлов.md",
+    "Программирование на Bash/3_Основы Regexp.md",
+    "Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
+    "Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
+    "Виртуализация и облачные решения/2_Docker.md",
+    "Программирование на Bash/2_Перенаправление потоков.md",
+    "Программирование на Bash/1_Переменные и условные операторы.md",
+    "Администрирование ОС Linux/Тестовое задание.md",
+    "Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
+    "Администрирование ОС Linux/2_Производительность системы.md",
+    "Администрирование ОС Linux/1_Производительность системы.md",
+    "Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack.md",
+    "Виртуализация и облачные решения/Виртуализация и облачные решения. AWS, GCP, Openstack.md",
+    "Виртуализация и облачные решения/Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
+    "Виртуализация и облачные решения",
+    "Новая папка",
+    "Pictur/Без названия.base",
+    "Без названия.base",
+    "Программирование на Bash/Новая папка",
+    "Программирование на Bash",
+    "Pictur"
+  ]
+}
