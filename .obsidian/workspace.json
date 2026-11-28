@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -203,9 +202,10 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "DevOps_lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
     "DevOps_lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
-    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "DevOps_lectures/Администрирование ОС Linux/1_Производительность системы.md",
     "Pasted image 20261128214311.png",
     "Pasted image 20261128213931.png",
@@ -213,7 +213,6 @@
     "Pasted image 20261128212024.png",
     "Pasted image 20261128211847.png",
     "Pasted image 20261128211812.png",
-    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
     "Pasted image 20261128204836.png",
     "Pasted image 20261128183626.png",
