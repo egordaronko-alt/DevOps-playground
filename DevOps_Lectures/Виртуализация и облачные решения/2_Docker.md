@@ -76,3 +76,16 @@ docker run --detach -p 8086:80 -v ./data:/1 --name nginx_v2 nginx:latest
 3. **9093 (Alertmanager):** Они «прыгнули» через один порт (9092 они оставили для чего-то другого, возможно, для внутренних тестов), и взяли 9093. Это историческое решение.
 4. **9100 (Node Exporter):** Это самый старый компонент. Разработчики решили взять «круглое» число 9100, чтобы оно не пересекалось с портами Prometheus (90xx). Порт 9100 стал негласным стандартом для сбора системных метрик.
 5. **Grafana** — `3000`
+
+```
+docker compose stop          # остановить, но контейнер ОСТАЁТСЯ (можно start)
+docker compose start         # запустить остановленный
+
+docker compose down          # остановить И УДАЛИТЬ контейнеры + сеть. Тома остаются
+docker compose down -v       # + удалить тома (данные Prometheus пропадут)
+docker compose down --rmi all  # + удалить скачанные образы
+
+docker volume ls                                  (все тома)
+docker volume ls | grep docker-homework           (проект docker-homework)
+docker volume rm docker-homework_prometheus-data
+```
