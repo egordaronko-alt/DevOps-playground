@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
+                "file": "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2_Docker"
+              "title": "6.4. Docker. Part 2. Daronko Egor"
             }
           }
         ]
@@ -202,12 +202,12 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "Pasted image 20261128161631.png",
     "Pasted image 20261128134540.png",
     "Pasted image 20261128131731.png",
     "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
-    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "DevOps_lectures/Администрирование ОС Linux/Тестовое задание.md",
     "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
     "DevOps_lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
