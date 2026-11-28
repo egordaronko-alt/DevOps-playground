@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -202,6 +203,11 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Pasted image 20261128214311.png",
+    "Pasted image 20261128213931.png",
+    "Pasted image 20261128213857.png",
+    "Pasted image 20261128212024.png",
+    "Pasted image 20261128211847.png",
     "Pasted image 20261128211812.png",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
