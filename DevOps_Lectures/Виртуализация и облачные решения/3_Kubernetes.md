@@ -47,3 +47,56 @@ Ubuntu VM       → ядро + systemd + apt + все пакеты + shell      
 
 ---
 ![[Pasted image 20261201172840.png|550]]
+
+---
+# Локальные кластеры (kind, k3s, k3d, minicube)
+
+kind - Запускает Kubernetes кластер в Docker контейнерах
+Преимущества:
+- Быстрый старт (<1 минуты)
+- Минимальное потребление ресурсов
+- Поддержка мультинодовых кластеров
+- Идеально для тестирования
+### **Установка**
+#### Linux
+>curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.20.0/kind-linux-amd64
+   chmod +x ./kind
+   sudo mv ./kind /usr/local/bin/kind
+### Запуск кластера
+
+>kind create cluster --name my-cluster
+### **Проверка**
+
+>kubectl cluster-info --context kind-my-cluster
+   kubectl get nodes
+
+### **Мультинодовый кластер (конфигурация):**
+\# kind-config.yaml
+\#kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  \- role: control-plane
+  \- role: worker
+  \- role: worker
+
+kind create cluster --config kind-config.yaml - команда создания кластера
+# k3s (lightweight kubernetes)
+Облегченный Kubernetes от Rancher. Один бинарный файл. Для edge и IoT.
+Преимущества:
+- Полнофункциональный Kubernetes
+- Малое потребление ресурсов (512MB RAM)
+- Встроенный LoadBalancer и Storage
+- Готов к продакшену
+## **Установка**
+>curl -sfL https://get.k3s.io | sh -
+## **Проверка**
+>sudo k3s kubectl get nodes
+## **Использование обычного kubectl**
+\# Скопировать конфиг
+mkdir ~/.kube
+sudo cp /etc/rancher/k3s/k3s.yaml ~/.kube/config
+sudo chown $USER ~/.kube/config
+\# Теперь работает обычный kubectl
+kubectl get nodes
+
+![[Pasted image 20261201205345.png|541]]
