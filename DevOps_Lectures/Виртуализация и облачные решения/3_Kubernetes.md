@@ -100,3 +100,7 @@ sudo chown $USER ~/.kube/config
 kubectl get nodes
 
 ![[Pasted image 20261201205345.png|541]]
+
+---
+![[Pasted image 20261202091449.png|459]]
+![[Pasted image 20261202091927.png|420]]![[Pasted image 20261202091941.png|484]]![[Pasted image 20261202091954.png|432]]
