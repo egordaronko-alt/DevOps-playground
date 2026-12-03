@@ -177,8 +177,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
@@ -203,6 +203,10 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
+    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
+    "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "Pasted image 20261202091954.png",
     "Pasted image 20261202091941.png",
     "Pasted image 20261202091927.png",
@@ -213,10 +217,7 @@
     "DevOps_lectures/Pictures/Pasted image 20261201172642.png",
     "DevOps_lectures/Pictures/Pasted image 20261201172549.png",
     "DevOps_lectures/Pictures/Pasted image 20261130123554.png",
-    "DevOps_lectures/Pictures/Pasted image 20261130123415.png",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
-    "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
-    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
     "DevOps_lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
     "DevOps_lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
