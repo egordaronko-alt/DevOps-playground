@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
+                "file": "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kubernetes. Part 1. Daronko Egor"
+              "title": "3_Kubernetes"
             }
           }
         ]
@@ -203,6 +203,7 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
     "Pasted image 20261203203651.png",
     "Pasted image 20261203203608.png",
     "Pasted image 20261203201820.png",
@@ -211,14 +212,12 @@
     "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
     "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
-    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "Pasted image 20261202091954.png",
     "Pasted image 20261202091941.png",
     "Pasted image 20261202091927.png",
     "Pasted image 20261202091449.png",
     "DevOps_lectures/Pictures/Pasted image 20261129221218.png",
-    "DevOps_lectures/Pictures/Pasted image 20261201205345.png",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
     "DevOps_lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
