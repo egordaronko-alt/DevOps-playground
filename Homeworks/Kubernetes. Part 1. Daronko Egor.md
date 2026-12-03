@@ -84,3 +84,5 @@ location / {
  - ConfigMap с конфигом nginx;
  - Deployment, который бы подключал этот configmap;
  - Ingress, который будет направлять запросы по префиксу /test на наш сервис.
+![[Pasted image 20261203203608.png]]
+![[Pasted image 20261203203651.png]]
