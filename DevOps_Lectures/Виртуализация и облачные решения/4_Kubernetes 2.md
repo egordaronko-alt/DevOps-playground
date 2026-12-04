@@ -44,3 +44,52 @@ ETCDCTL_API=3 etcdctl snapshot restore /backup/etcd-snapshot.db \
 
 > [!danger] 🔴 ВАЖНО  
 > Никогда не редактировать etcd вручную в кластере!!!
+---
+### Kube-controller-manager
+**Роль:** Управление контроллерами, которые поддерживают желаемое состояние кластера.
+**Основные контроллеры:**
+1. **Deployment Controller** — управляет ReplicaSets
+2. **ReplicaSet Controller** — поддерживает количество реплик
+3. **Node Controller** — мониторит состояние узлов
+4. **Job Controller** — запускает и завершает Jobs
+5. **Endpoint Controller** — синхронизирует Endpoints с Services
+6. **Namespace Controller** — удаляет ресурсы в namespace
+7. **Service Account Controller** — создаёт ServiceAccounts для namespaces
+### Пример работы controller:
+**ReplicaSet контроллер видит:**
+```yaml
+apiVersion: apps/v1
+kind: ReplicaSet
+spec:
+  replicas: 3  # Желаемое количество
+```
+---
+### Kube-scheduler
+**Роль:** Привязка неподключенных подов к узлам (binding).
+#### Процесс планирования:
+1. **Filtering** — отсеивание неподходящих узлов
+   - Достаточно ресурсов (CPU, Memory, GPU)
+   - Node selector/label match
+   - Taints/tolerations
+   - Node affinity
+2. **Scoring** — оценка подходящих узлов
+   - CPU/Memory load balancing
+   - Zone spreading
+   - Soft affinity rules
+1. **Binding** — финальное назначение
+![[Pasted image 20261204174403.png|586]]
+### Kube-scheduler
+**Пример кастомного scheduler:**
+```yaml
+# Создание пода с селектором узла
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  nodeSelector:
+    gpu: "true"  # Только на GPU узлах
+  containers:
+  - name: nginx
+    image: nginx
+```
