@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
+                "file": "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3_Kubernetes"
+              "title": "4_Kubernetes 2"
             }
           }
         ]
@@ -203,23 +203,25 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
-    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
-    "Pasted image 20261203203651.png",
-    "Pasted image 20261203203608.png",
-    "Pasted image 20261203201820.png",
-    "Pasted image 20261203201802.png",
-    "Pasted image 20261203200130.png",
-    "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
-    "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
-    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
+    "Pasted image 20261204172654.png",
+    "Pasted image 20261204172348.png",
+    "Pasted image 20261204172225.png",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
-    "Pasted image 20261202091954.png",
-    "Pasted image 20261202091941.png",
-    "Pasted image 20261202091927.png",
-    "Pasted image 20261202091449.png",
-    "DevOps_lectures/Pictures/Pasted image 20261129221218.png",
-    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
+    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
+    "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
+    "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
+    "DevOps_lectures/Pictures/Pasted image 20261203203651.png",
+    "DevOps_lectures/Pictures/Pasted image 20261203203608.png",
+    "DevOps_lectures/Pictures/Pasted image 20261203201820.png",
+    "DevOps_lectures/Pictures/Pasted image 20261203201802.png",
+    "DevOps_lectures/Pictures/Pasted image 20261203200130.png",
+    "DevOps_lectures/Pictures/Pasted image 20261202091954.png",
+    "DevOps_lectures/Pictures/Pasted image 20261202091941.png",
+    "DevOps_lectures/Pictures/Pasted image 20261202091927.png",
+    "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
+    "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "DevOps_lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
     "DevOps_lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
     "DevOps_lectures/Администрирование ОС Linux/1_Производительность системы.md",
