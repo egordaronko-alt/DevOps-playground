@@ -94,9 +94,9 @@ spec:
     image: nginx
 ```
 ---
-## Worker Node компоненты
+# Worker Node компоненты
 
-### Kubelet
+## Kubelet
 
 **Роль:** Агент, работающий на каждом Worker Node, управляет подами на узле.
 
@@ -106,3 +106,110 @@ spec:
 - Поддержание контейнеров в рабочем состоянии
 - Мониторинг состояния подов и отчёт в Control Plane
 - Выполнение liveness и readiness probes
+#### Рабочий процесс:
+- **kubelet регистрирует узел**
+  Node: worker-01 → API Server
+- **Получает список подов для запуска**
+  API Server → PodSpecs → kubelet
+- **Взаимодействие с Container Runtime**
+  kubelet → CRI (Container Runtime Interface) → containerd / CRI-O / Docker
+#### Важные файлы kubelet:
+``` bash
+/var/lib/kubelet/config.yaml      # Конфигурация
+/var/lib/kubelet/kubeadm-flags.env
+/etc/kubernetes/pki/ca.crt        # Certificates
+```
+---
+### Kube-proxy
+**Роль:** Сетевой прокси, реализующий Service и Endpoints концепцию.
+**Режимы работы:**
+1. **iptables** (по умолчанию) — настройка правил firewall
+2. **ipvs** — использование IP Virtual Server для лучшей производительности
+3. **userspace** — устаревший режим
+## Как работает Service
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+spec:
+  selector:
+    app: nginx
+  ports:
+  - port: 80
+    targetPort: 8080
+  type: ClusterIP  # Внутренний IP
+```
+## Маппинг:
+- **ClusterIP (10.96.123.45:80)**
+    - → kube-proxy правила
+        - → Endpoints (10.244.1.5:8080, 10.244.2.3:8080)
+## Производительность:
+**# IPVS режим (рекомендуется для крупных кластеров)**
+bash
+kube-proxy --proxy-mode=ipvs
+
+---
+### CoreDNS
+**Роль:** DNS сервер для кластера, обеспечивает разрешение имён Services и Pods.
+**Основные функции:**
+- Разрешение имён Services внутри кластера
+- DNS для подов (pod-name.namespace.pod.cluster.local)
+- Автоматическое обнаружение новых Services и Endpoints
+- Интеграция с Service Discovery
+#### Как работает DNS:
+**Service DNS**
+```
+nginx-service.default.svc.cluster.local
+```
+---
+#### Container Runtime Interface (CRI)
+**Поддерживаемые runtime:**
+- **containerd** (рекомендуется) — стандарт от CNCF
+- **CRI-O** — легковесная альтернатива
+- **Docker Engine** — поддержка прекращена в 1.24+
+**Проверка runtime:**
+```bash
+kubectl get nodes -o wide
+```
+---
+# Сетевые плагины CNI (сетевые драйверы)
+Без них поды не смогут общаться
+### 1. Calico
+**Особенности:**
+- Политики сетевой безопасности (NetworkPolicy)
+- BGP роутинг для маршрутизации
+- Поддержка eBPF mode для производительности
+- Подходит для облачных и bare-metal
+**Установка:**
+```bash
+kubectl apply -f https://docs.projectcalico.org/manifests/calico.yaml
+```
+### Пример NetworkPolicy:
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: deny-all
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+  - Egress
+```
+### 2. Weave Net
+**Особенности:**
+- Простой в установке
+- Автоматическое обнаружение топологии
+- Встроенное шифрование трафика (опционально)
+- DNS для пода с автоматическими DNS именами
+**Установка:**
+```bash
+kubectl apply -f "https://cloud.weave.works/k8s/net?k8s-version=$(kubectl version | base64 | tr -d '\n')"
+```
+### 2. Flannel
+### 3. Cilium
+
+![[Pasted image 20261205161112.png|599]]
+
+---
