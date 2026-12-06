@@ -213,3 +213,4 @@ kubectl apply -f "https://cloud.weave.works/k8s/net?k8s-version=$(kubectl versio
 ![[Pasted image 20261205161112.png|599]]
 
 ---
+с
