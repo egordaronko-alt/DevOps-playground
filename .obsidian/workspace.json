@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -202,6 +203,7 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Pasted image 20261207211149.png",
     "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "Pasted image 20261205161112.png",
