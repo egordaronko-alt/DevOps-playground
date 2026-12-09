@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
+                "file": "DevOps_lectures/Автоматизация и CI CD/2_Ansible 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1_Ansible"
+              "title": "2_Ansible 2"
             }
           }
         ]
@@ -203,22 +203,23 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
+    "DevOps_lectures/Автоматизация и CI CD/2_Ansible 2.md",
+    "DevOps_lectures/Автоматизация и CI CD/1_Ansible — копия.md",
+    "DevOps_lectures/Pictures/Pasted image 20261209164652.png",
+    "DevOps_lectures/Pictures/Pasted image 20261209155742.png",
+    "DevOps_lectures/Pictures/Pasted image 20261209155726.png",
+    "DevOps_lectures/Pictures/Pasted image 20261209155449.png",
+    "DevOps_lectures/Pictures/Pasted image 20261209155235.png",
+    "DevOps_lectures/Pictures/Pasted image 20261209145921.png",
+    "DevOps_lectures/Pictures/Pasted image 20261209144621.png",
     "Pasted image 20261209164652.png",
     "Pasted image 20261209155742.png",
     "Pasted image 20261209155726.png",
-    "Pasted image 20261209155449.png",
-    "Pasted image 20261209155235.png",
-    "Pasted image 20261209145921.png",
-    "Pasted image 20261209144621.png",
     "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
     "DevOps_lectures/Программирование на Bash/5_Разбор скриптов и их написание.md",
-    "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
-    "Pasted image 20261208205803.png",
-    "Pasted image 20261208205739.png",
-    "Pasted image 20261208205721.png",
-    "Pasted image 20261208205702.png",
     "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
     "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
