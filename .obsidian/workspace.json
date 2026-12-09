@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
+                "file": "Homeworks/7-1-ansible-hw.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1_Ansible"
+              "title": "7-1-ansible-hw"
             }
           }
         ]
@@ -203,8 +203,11 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
-    "DevOps_lectures/Автоматизация и CI CD/2_Ansible 2.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
+    "Homeworks/7-1-ansible-hw.md",
     "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия — копия.md",
+    "DevOps_lectures/Автоматизация и CI CD/2_Ansible 2.md",
     "DevOps_lectures/Автоматизация и CI CD/1_Ansible — копия.md",
     "DevOps_lectures/Pictures/Pasted image 20261209164652.png",
     "DevOps_lectures/Pictures/Pasted image 20261209155742.png",
@@ -218,14 +221,12 @@
     "Pasted image 20261209155726.png",
     "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
     "DevOps_lectures/Программирование на Bash/5_Разбор скриптов и их написание.md",
-    "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
     "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
-    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "DevOps_lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
     "DevOps_lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
     "DevOps_lectures/Администрирование ОС Linux/1_Производительность системы.md",
