@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
+                "file": "DevOps_lectures/Программирование на Bash/5_Разбор скриптов и их написание.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "6.4. Docker. Part 2. Daronko Egor — копия"
+              "title": "5_Разбор скриптов и их написание"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -202,6 +203,8 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "Pasted image 20261208205803.png",
     "Pasted image 20261208205739.png",
@@ -214,7 +217,6 @@
     "Pasted image 20261205161112.png",
     "Pasted image 20261204174403.png",
     "Pasted image 20261204172654.png",
-    "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
