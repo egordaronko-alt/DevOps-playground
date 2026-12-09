@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Программирование на Bash/5_Разбор скриптов и их написание.md",
+                "file": "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5_Разбор скриптов и их написание"
+              "title": "1_Ansible"
             }
           }
         ]
@@ -203,6 +203,8 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
+    "DevOps_lectures/Программирование на Bash/5_Разбор скриптов и их написание.md",
     "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
@@ -226,7 +228,6 @@
     "DevOps_lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
     "DevOps_lectures/Администрирование ОС Linux/1_Производительность системы.md",
     "DevOps_lectures/Администрирование ОС Linux/Тестовое задание.md",
-    "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
     "DevOps_lectures/Администрирование ОС Linux/2_Производительность системы.md",
     "fix_images.py",
     "fix_images.py.py",
