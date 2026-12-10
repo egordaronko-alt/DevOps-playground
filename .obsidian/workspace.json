@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/7-1-ansible-hw.md",
+                "file": "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "7-1-ansible-hw"
+              "title": "Kubernetes. Part 1. Daronko Egor"
             }
           }
         ]
@@ -203,10 +203,10 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
+    "Homeworks/7-1-ansible-hw.md",
     "Homeworks/README.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
-    "Homeworks/7-1-ansible-hw.md",
-    "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия — копия.md",
     "DevOps_lectures/Автоматизация и CI CD/2_Ansible 2.md",
     "DevOps_lectures/Автоматизация и CI CD/1_Ansible — копия.md",
