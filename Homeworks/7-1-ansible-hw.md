@@ -98,7 +98,41 @@
 2. Сконфигурировать файл index.html c выводом характеристик каждого компьютера как веб-страницу по умолчанию для Apache. Необходимо включить CPU, RAM, величину первого HDD, IP-адрес. Используйте [Ansible facts](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html) и [jinja2-template](https://linuxways.net/centos/how-to-use-the-jinja2-template-in-ansible/). Необходимо реализовать handler: перезапуск Apache только в случае изменения файла конфигурации Apache.
 3. Открыть порт 80, если необходимо, запустить сервер и добавить его в автозагрузку.
 4. Сделать проверку доступности веб-сайта (ответ 200, модуль uri).
+```yml
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for netology_role
+- name: Apache installing
+  apt:
+    name:
+      - apache2
+      - nano
+    state: present
+    update_cache: yes
 
-#### **Критерии оценки**
+- name: Creating index.html from template
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: /var/www/html/index.html
+    mode: '0644'
+  notify: Restart Apache
 
-Это задание **для самостоятельной работы и оно не будет проверяться экспертом**. Вы можете задать свой вопрос в личном кабинете под самим заданием.
+- name: Open port 80
+  community.general.ufw:
+    rule: allow
+    port: '80'
+    proto: tcp
+  ignore_errors: yes
+
+- name: Start apache2 and add to startup
+  ansible.builtin.systemd:
+      name: apache2
+      state: started
+      enabled: yes
+
+- name: Response code 200
+  ansible.builtin.uri:
+    url: http://localhost
+    status_code: 200
+```
+![[Pasted image 20261213220455.png]]
