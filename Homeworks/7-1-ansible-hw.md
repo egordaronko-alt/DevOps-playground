@@ -85,7 +85,24 @@
 **Выполните действия, приложите файлы с модифицированным плейбуком и вывод выполнения.**
 
 Модифицируйте плейбук из пункта 3, задания 1. В качестве приветствия он должен установить IP-адрес и hostname управляемого хоста, пожелание хорошего дня системному администратору.
+```yaml
+- hosts: my
+  become: yes
+  vars:
+    hello_name: "Это Vagrant-машина. Удачной работы!"
+    good_job: "Хорошей работы, системный администратор!"
+  tasks:
 
+  - name: Change motd with custom message
+    ansible.builtin.copy:
+      content: |
+        {{ welcome_message }}{{ hello_name }}
+        IP: {{ ansible_default_ipv4.address }}
+        Hostname: {{ inventory_hostname }}
+        {{ good_job }}
+      dest: /etc/motd
+      mode: '0644'
+```
 ### **Задание 3**
 
 **Выполните действия, приложите архив с ролью и вывод выполнения.**
