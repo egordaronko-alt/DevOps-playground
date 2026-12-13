@@ -29,8 +29,28 @@
 Плейбуки должны:
 
 1. Скачать какой-либо архив, создать папку для распаковки и распаковать скаченный архив. Например, можете использовать [официальный сайт](https://kafka.apache.org/downloads) и зеркало Apache Kafka. При этом можно скачать как исходный код, так и бинарные файлы, запакованные в архив — в нашем задании не принципиально.
-
+```yaml
+---
+- hosts: my
+  become: yes
+  tasks:
+  - name: Create a directory if it does not exist
+    ansible.builtin.file:
+      path: /home/vagrant/netology_dir
+      state: directory
+      mode: '0755'
+  - name: Download archive
+    ansible.builtin.get_url:
+      url: https://archive.apache.org/dist/kafka/4.4.0/kafka-4.4.0-src.tgz
+      dest: /tmp/kafka-4.4.0-src.tgz
+  - name: Unarchive
+    ansible.builtin.unarchive:
+      src: /tmp/kafka-4.4.0-src.tgz
+      dest: /home/vagrant/netology_dir
+      remote_src: yes
+```
 2. Установить пакет tuned из стандартного репозитория вашей ОС. Запустить его, как демон — конфигурационный файл systemd появится автоматически при установке. Добавить tuned в автозагрузку.
+
 3. Изменить приветствие системы (motd) при входе на любое другое. Пожалуйста, в этом задании используйте переменную для задания приветствия. Переменную можно задавать любым удобным способом.
 
 ### **Задание 2**
