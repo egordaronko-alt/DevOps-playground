@@ -285,3 +285,4 @@ _Показывает текущие версии Helm и kubectl, чтобы у
 helm version
 kubectl version
 ```
+commited
