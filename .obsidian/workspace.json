@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
+                "file": "Homeworks/Terraform homework 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4_Kubernetes 2"
+              "title": "Terraform homework 1"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -203,6 +202,10 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Без названия.md",
+    "Homeworks/Terraform homework 1.md",
+    "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
+    "Homeworks/Документ DOCX.docx",
     "DevOps_lectures/Автоматизация и CI CD/3_Terraform.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
@@ -225,7 +228,6 @@
     "Pasted image 20261209164652.png",
     "Pasted image 20261209155742.png",
     "DevOps_lectures/Программирование на Bash/5_Разбор скриптов и их написание.md",
-    "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "DevOps_lectures/Виртуализация и облачные решения/3_Kubernetes.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker — копия.md",
     "DevOps_lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
