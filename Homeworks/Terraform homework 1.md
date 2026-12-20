@@ -354,6 +354,12 @@ LISTEN 0 511 0.0.0.0:80  (apache/php)
    ▼
 Контейнер wordpress: порт 80 (IP 172.17.0.3)
 
+Cхема работы сети:
+Извне:  Клиент → IP_ВМ:1080 → DNAT → docker0 → veth → eth0 контейнера → nginx:80
+Изнутри: nginx → eth0 → veth → docker0 → veth → eth0 wordpress → wordpress:80
+В интернет: wordpress → eth0 → veth → docker0 → SNAT (MASQUERADE на хосте) → eth0 хоста → интернет
+На хост:  nginx → eth0 → veth → docker0 → 172.17.0.1 (хост)
+
 ---
 
 ## 8. Итог
