@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/Terraform homework 1.md",
+                "file": "Homeworks/7-1-ansible-hw.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Terraform homework 1"
+              "title": "7-1-ansible-hw"
             }
           }
         ]
@@ -203,8 +203,8 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
-    "Без названия.md",
     "Homeworks/Terraform homework 1.md",
+    "Без названия.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "Homeworks/Документ DOCX.docx",
     "DevOps_lectures/Автоматизация и CI CD/3_Terraform.md",
