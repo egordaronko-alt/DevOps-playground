@@ -80,7 +80,7 @@ resource "yandex_compute_instance" "database" {
 
 ### **Задание 4***
 
-Изучите [инструкцию](https://cloud.yandex.ru/docs/tutorials/infrastructure-management/terraform-quickstart) yandex для terraform. Добейтесь работы паплайна с безопасной передачей токена от облака в terraform через переменные окружения.
+Изучите [инструкцию](https://cloud.yandex.ru/docs/tutorials/infrastructure-management/terraform-quickstart) yandex для terraform. Добейтесь работы пайплайна с безопасной передачей токена от облака в terraform через переменные окружения.
 
 Для этого:
 
