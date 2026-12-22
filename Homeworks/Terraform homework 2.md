@@ -39,8 +39,42 @@
 Выполните действия, приложите скриншот скриптов, скриншот выполненного проекта.
 
 1. Добавить еще одну виртуальную машину.
-2. Установить на нее любую базу данных.
-3. Выполнить проверку состояния запущенных служб через Ansible.
+```yml
+resource "yandex_compute_instance" "database" {
+  name        = "database"
+  hostname    = "database" 
+  platform_id = "standard-v3"
+  zone        = "ru-central1-d"
+
+
+  resources {
+    cores         = 2
+    memory        = 1
+    core_fraction = 20
+  }
+
+  boot_disk {
+    initialize_params {
+      image_id = data.yandex_compute_image.ubuntu_2204_lts.image_id
+      type     = "network-hdd"
+      size     = 10
+    }
+  }
+
+  metadata = {
+    user-data          = file("./cloud-init.yml")
+    serial-port-enable = 1
+  }
+
+  scheduling_policy { preemptible = true }
+    network_interface {
+    subnet_id          = yandex_vpc_subnet.develop_d.id
+    nat                = false
+    security_group_ids = [yandex_vpc_security_group.LAN.id]
+  }
+```
+1. Установить на нее любую базу данных.
+2. Выполнить проверку состояния запущенных служб через Ansible.
 
 ### **Задание 4***
 
