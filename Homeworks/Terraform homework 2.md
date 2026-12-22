@@ -88,13 +88,5 @@ resource "yandex_compute_instance" "database" {
 2. Удалите из кода строчку “token = var.yandex_cloud_token”. Terraform будет считывать значение ENV переменной YC_TOKEN.
 3. Выполните команду export YC_TOKEN=$(yc iam create-token) и в том же shell запустите terraform.
 4. Для того чтобы вам не нужно было каждый раз выполнять export - добавьте данную команду в самый конец файла ~/.bashrc
-
-**Дополнительные материалы:**
-
-1. [Nginx. Руководство для начинающих](https://nginx.org/ru/docs/beginners_guide.html).
-2. [Ansible User Guide](https://docs.ansible.com/ansible/latest/user_guide/index.html).
-3. [Terraform Documentation](https://www.terraform.io/docs/index.html).
-
-#### **Критерии оценки**
-
-Это задание **для самостоятельной работы и оно не будет проверяться экспертом**. Вы можете задать свой вопрос в личном кабинете под самим заданием.
+![[Pasted image 20261222220343.png]]
+![[Pasted image 20261222221029.png]]
