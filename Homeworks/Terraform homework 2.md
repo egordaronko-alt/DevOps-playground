@@ -73,7 +73,9 @@ resource "yandex_compute_instance" "database" {
     security_group_ids = [yandex_vpc_security_group.LAN.id]
   }
 ```
+![[Pasted image 20261222203057.png]]
 1. Установить на нее любую базу данных.
+![[Pasted image 20261222203711.png]]
 2. Выполнить проверку состояния запущенных служб через Ansible.
 
 ### **Задание 4***
