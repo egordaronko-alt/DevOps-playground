@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 201.5
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -205,10 +205,15 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
+    "Homeworks/Cloud infrastructure deployment.md",
+    "Homeworks/7-1-ansible-hw.md",
+    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
     "Homeworks/Terraform homework 1.md",
+    "Homeworks/Terraform homework 2.md",
+    "Homeworks/README.md",
     "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
     "Pasted image 20261223200605.png",
-    "Homeworks/Terraform homework 2.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2 — копия.md",
     "Pasted image 20261222221029.png",
     "Pasted image 20261222220343.png",
@@ -220,16 +225,12 @@
     "Pasted image 20261222172144.png",
     "Pasted image 20261222172128.png",
     "Homeworks/Terraform homework 1 — копия.md",
-    "Homeworks/7-1-ansible-hw.md",
     "Без названия.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2.md",
     "Homeworks/Документ DOCX.docx",
     "DevOps_lectures/Автоматизация и CI CD/3_Terraform.md",
     "DevOps_lectures/Виртуализация и облачные решения/2_Docker.md",
     "DevOps_lectures/Виртуализация и облачные решения/1_Виртуализация и облачные решения. AWS, GCP, Openstack — копия.md",
-    "Homeworks/6.4. Docker. Part 2. Daronko Egor.md",
-    "Homeworks/README.md",
-    "Homeworks/Kubernetes. Part 1. Daronko Egor.md",
     "DevOps_lectures/Автоматизация и CI CD/2_Ansible 2.md",
     "DevOps_lectures/Автоматизация и CI CD/1_Ansible.md",
     "Homeworks/6.4. Docker. Part 2. Daronko Egor — копия — копия.md",

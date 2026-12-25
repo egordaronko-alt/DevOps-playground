@@ -21,7 +21,7 @@ def replace_image(match):
         alt_text = "Скриншот"
 
     # Путь: предполагаем, что картинки лежат в папке Pictures рядом с лекциями
-    new_link = f"![{alt_text}](../DevOps_lectures/Pictures/{encoded_path})"
+    new_link = f"![{alt_text}](../DevOps_Lectures/Pictures/{encoded_path})"
     return new_link
 
 count_files = 0

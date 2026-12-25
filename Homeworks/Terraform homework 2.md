@@ -89,4 +89,4 @@ resource "yandex_compute_instance" "database" {
 3. Выполните команду export YC_TOKEN=$(yc iam create-token) и в том же shell запустите terraform.
 4. Для того чтобы вам не нужно было каждый раз выполнять export - добавьте данную команду в самый конец файла ~/.bashrc
 ![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222220343.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222221029.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222221029.png)
