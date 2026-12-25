@@ -58,7 +58,8 @@
 13. Сделайте `git push origin master`.
 
 В качестве ответа добавьте ссылку на этот коммит в ваш md-файл с решением.
-[First commit · egordaronko-alt/githome@7d44f94](https://github.com/egordaronko-alt/githome/commit/7d44f94205de2bc37951be5ee8963a0b2672430d)
+ [First commit · egordaronko-alt/githome@7d44f94](https://github.com/egordaronko-alt/githome/commit/7d44f94205de2bc37951be5ee8963a0b2672430d)
+ 
 ---
 
 ### Задание 2
@@ -71,6 +72,7 @@
 4. Сделайте коммит и пуш.
 
 В качестве ответа добавьте ссылку на этот коммит в ваш md-файл с решением.
+[.gitignore · egordaronko-alt/githome@f635958](https://github.com/egordaronko-alt/githome/commit/f635958cc877777e3a584282afbe48f87518cb59)
 
 ---
 
