@@ -2,8 +2,8 @@ import os
 import re
 
 # Папка, где скрипт ищет файлы ('.' — текущая папка)
-#folder_path = './Homeworks'
-folder_path = './DevOps_Lectures'
+folder_path = './Homeworks'
+#folder_path = './DevOps_Lectures'
 
 # Регулярка ищет ![[имя_файла|размер]] или ![[имя_файла]]
 pattern = re.compile(r'!\[\[([^\]|]+?)(?:\|(\d+))?\]\]')
