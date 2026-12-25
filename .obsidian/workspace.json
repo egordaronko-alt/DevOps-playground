@@ -15,13 +15,29 @@
               "state": {
                 "file": "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "5_Git"
             }
+          },
+          {
+            "id": "05053fe5350b0e10",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "примечания к выпуску 1.16.2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -201,7 +217,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1ba78312f8d30f1d",
+  "active": "05053fe5350b0e10",
   "lastOpenFiles": [
     "Pasted image 20261223200605.png",
     "Homeworks/Terraform homework 2.md",
