@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
+                "file": "Homeworks/Terraform homework 2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,23 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5_Git"
-            }
-          },
-          {
-            "id": "05053fe5350b0e10",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "примечания к выпуску 1.16.2"
+              "title": "Terraform homework 2"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -99,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -217,11 +203,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "05053fe5350b0e10",
+  "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Homeworks/Terraform homework 1.md",
+    "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
     "Pasted image 20261223200605.png",
     "Homeworks/Terraform homework 2.md",
-    "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
     "DevOps_lectures/Виртуализация и облачные решения/4_Kubernetes 2 — копия.md",
     "Pasted image 20261222221029.png",
     "Pasted image 20261222220343.png",
@@ -232,8 +219,6 @@
     "Pasted image 20261222172218.png",
     "Pasted image 20261222172144.png",
     "Pasted image 20261222172128.png",
-    "Pasted image 20261222163513.png",
-    "Homeworks/Terraform homework 1.md",
     "Homeworks/Terraform homework 1 — копия.md",
     "Homeworks/7-1-ansible-hw.md",
     "Без названия.md",
