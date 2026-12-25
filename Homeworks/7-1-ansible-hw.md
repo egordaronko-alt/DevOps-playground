@@ -152,4 +152,4 @@
     url: http://localhost
     status_code: 200
 ```
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261213220455.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261213220455.png)

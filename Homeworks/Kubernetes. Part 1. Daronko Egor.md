@@ -8,7 +8,7 @@
 
 1. Запустите Kubernetes локально, используя k3s или minikube на свой выбор.
 2. Добейтесь стабильной работы всех системных контейнеров.
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261203200130.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261203200130.png)
 
 ### Задание 2
 
@@ -48,8 +48,8 @@ spec:
 
 2. Запустите Deployment в своём кластере и добейтесь его стабильной работы.
 
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261203201802.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261203201820.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261203201802.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261203201820.png)
 
 
 ### Задание 3
@@ -84,5 +84,5 @@ location / {
  - ConfigMap с конфигом nginx;
  - Deployment, который бы подключал этот configmap;
  - Ingress, который будет направлять запросы по префиксу /test на наш сервис.
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261203203608.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261203203651.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261203203608.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261203203651.png)

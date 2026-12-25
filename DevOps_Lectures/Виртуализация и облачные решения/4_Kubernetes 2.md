@@ -1,7 +1,7 @@
 ## Архитектура Kubernetes (Control Plane, функции)
 ---
-![[Pasted image 20261204172225.png]]
-![[Pasted image 20261204172348.png|348]]
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261204172225.png)
+![Скриншот|348](../DevOps_Lectures/Pictures/Pasted%20image%2020261204172348.png)
 > [!important] 🔴 Kube-apiserver
 > Центральный компонент управления, единственная точка входа для всех запросов к кластеру.
 > 
@@ -10,7 +10,7 @@
 > - Валидация и аутентификация запросов
 > - Применение изменений к состоянию кластера
 > - Горизонтальное масштабирование через load balancer
-![[Pasted image 20261204172654.png|348]]
+![Скриншот|348](../DevOps_Lectures/Pictures/Pasted%20image%2020261204172654.png)
 
 ---
 > [!important] 🔴 Etcd
@@ -77,7 +77,7 @@ spec:
    - Zone spreading
    - Soft affinity rules
 1. **Binding** — финальное назначение
-![[Pasted image 20261204174403.png|586]]
+![Скриншот|586](../DevOps_Lectures/Pictures/Pasted%20image%2020261204174403.png)
 ### Kube-scheduler
 **Пример кастомного scheduler:**
 ```yaml
@@ -210,14 +210,14 @@ kubectl apply -f "https://cloud.weave.works/k8s/net?k8s-version=$(kubectl versio
 ### 2. Flannel
 ### 3. Cilium
 
-![[Pasted image 20261205161112.png|599]]
+![Скриншот|599](../DevOps_Lectures/Pictures/Pasted%20image%2020261205161112.png)
 
 ---
 # Helm 3
 
 Helm - пакетный менеджер для Kubernetes (как apt и yum)
 Превращает сложный YAML файл в простые команды
-![[Pasted image 20261207211149.png|465]]
+![Скриншот|465](../DevOps_Lectures/Pictures/Pasted%20image%2020261207211149.png)
 # Helm
 ## Концепции
 - **Chart** — пакет, содержащий все необходимые ресурсы для приложения
@@ -255,11 +255,11 @@ _Показывает все репозитории, которые вы уже 
 ```
 helm repo list
 ```
-![[Pasted image 20261208205641.png|354]]
-![[Pasted image 20261208205702.png|383]]
-![[Pasted image 20261208205721.png|509]]
-![[Pasted image 20261208205739.png|423]]
-![[Pasted image 20261208205803.png|484]]
+![Скриншот|354](../DevOps_Lectures/Pictures/Pasted%20image%2020261208205641.png)
+![Скриншот|383](../DevOps_Lectures/Pictures/Pasted%20image%2020261208205702.png)
+![Скриншот|509](../DevOps_Lectures/Pictures/Pasted%20image%2020261208205721.png)
+![Скриншот|423](../DevOps_Lectures/Pictures/Pasted%20image%2020261208205739.png)
+![Скриншот|484](../DevOps_Lectures/Pictures/Pasted%20image%2020261208205803.png)
 
 ---
 # Диагностика ошибок в Helm

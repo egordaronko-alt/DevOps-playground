@@ -17,19 +17,19 @@
 
 Повторить демонстрацию лекции (развернуть vpc, 2 веб сервера, бастион сервер).
 ![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222163051.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222163153.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222163403.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222163415.png)
-![Скриншот|531](../DevOps_lectures/Pictures/Pasted%20image%2020261222163513.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222163153.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222163403.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222163415.png)
+![Скриншот|531](../DevOps_Lectures/Pictures/Pasted%20image%2020261222163513.png)
 
 ### **Задание 2**
 
 1. С помощью ansible подключиться к web-a и web-b , установить на них nginx.(написать нужный ansible playbook)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222172218.png)
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222172144.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222172218.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222172144.png)
 
 2. Провести тестирование и приложить скриншоты развернутых в облаке ВМ, успешно отработавшего ansible playbook.  
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222173103.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222173103.png)
 #### __Дополнительные задания_ (со звёздочкой)_*
 
 Можете решить эти задания, если хотите глубже и/или шире разобраться в материале.
@@ -73,9 +73,9 @@ resource "yandex_compute_instance" "database" {
     security_group_ids = [yandex_vpc_security_group.LAN.id]
   }
 ```
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222203057.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222203057.png)
 1. Установить на нее любую базу данных.
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222203711.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222203711.png)
 2. Выполнить проверку состояния запущенных служб через Ansible.
 
 ### **Задание 4***
@@ -88,5 +88,5 @@ resource "yandex_compute_instance" "database" {
 2. Удалите из кода строчку “token = var.yandex_cloud_token”. Terraform будет считывать значение ENV переменной YC_TOKEN.
 3. Выполните команду export YC_TOKEN=$(yc iam create-token) и в том же shell запустите terraform.
 4. Для того чтобы вам не нужно было каждый раз выполнять export - добавьте данную команду в самый конец файла ~/.bashrc
-![Скриншот](../DevOps_lectures/Pictures/Pasted%20image%2020261222220343.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222220343.png)
 ![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261222221029.png)

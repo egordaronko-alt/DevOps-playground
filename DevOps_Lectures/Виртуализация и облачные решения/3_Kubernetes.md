@@ -1,36 +1,36 @@
 Kubernetes - платформа для оркестрации контейнеров.
-![[Pasted image 20261129221218.png|513]]
-![[Pasted image 20261129221244.png|634]]![[Pasted image 20261129221523.png|243]]![[Pasted image 20261129221557.png|367]]
-![[Pasted image 20261130120952.png|475]]
+![Скриншот|513](../DevOps_Lectures/Pictures/Pasted%20image%2020261129221218.png)
+![Скриншот|634](../DevOps_Lectures/Pictures/Pasted%20image%2020261129221244.png)![Скриншот|243](../DevOps_Lectures/Pictures/Pasted%20image%2020261129221523.png)![Скриншот|367](../DevOps_Lectures/Pictures/Pasted%20image%2020261129221557.png)
+![Скриншот|475](../DevOps_Lectures/Pictures/Pasted%20image%2020261130120952.png)
 [[POD]] - выступает оберткой для группировки контейнеров которые связаны друг с другом (для проксирования, сбора логов)
 
 ---
-![[Pasted image 20261130121900.png|439]]
+![Скриншот|439](../DevOps_Lectures/Pictures/Pasted%20image%2020261130121900.png)
 [[ReplicaSet]] - смотритель над количеством подов (если создать ReplicaSet с 3 подами, а затем в ручную удалим под, то kubernetes автоматически создаст новый под) это и есть Selfhealthing (самовосстановление). На практике Replicaset никогда не используется напрямую, вместо этого используется Deployment, который создает ReplicaSet автоматически.
 
 ---
-![[Pasted image 20261130122712.png|540]]
+![Скриншот|540](../DevOps_Lectures/Pictures/Pasted%20image%2020261130122712.png)
 В отличии от Deployment Job запускается и завершается(создает Pod и переходит в состояние complited)
 
 ---
-![[Pasted image 20261130122851.png|477]]
+![Скриншот|477](../DevOps_Lectures/Pictures/Pasted%20image%2020261130122851.png)
 [[CronJob]] - аналог Cron в linux, формат расписания тот же.
 
 ---
-![[Pasted image 20261130122930.png|461]]
+![Скриншот|461](../DevOps_Lectures/Pictures/Pasted%20image%2020261130122930.png)
 [[Deployment]] - самый важный примитив. 96%
 Ключевая фишка Rolling update - при изменении версии образа Kubernetes создает новый ReplicaSet и постепенно переключает трафик на новый ReplicaSet.
 
 ---
-![[Pasted image 20261130123113.png|511]]
+![Скриншот|511](../DevOps_Lectures/Pictures/Pasted%20image%2020261130123113.png)
 Используется, когда нужен Pod на каждом Node в кластере.
 
 ---
-![[Pasted image 20261130123415.png|509]]
+![Скриншот|509](../DevOps_Lectures/Pictures/Pasted%20image%2020261130123415.png)
 Podы имеют стабильные имена, нужен для баз данных например.
 
 ---
-![[Pasted image 20261130123554.png|456]]
+![Скриншот|456](../DevOps_Lectures/Pictures/Pasted%20image%2020261130123554.png)
 
 ---
 
@@ -40,13 +40,13 @@ Ubuntu VM       → ядро + systemd + apt + все пакеты + shell      
 Процесс на хосте → вообще ничего своего
 
 ---
-![[Pasted image 20261201172549.png|568]]
+![Скриншот|568](../DevOps_Lectures/Pictures/Pasted%20image%2020261201172549.png)
 
 ---
-![[Pasted image 20261201172642.png|567]]
+![Скриншот|567](../DevOps_Lectures/Pictures/Pasted%20image%2020261201172642.png)
 
 ---
-![[Pasted image 20261201172840.png|550]]
+![Скриншот|550](../DevOps_Lectures/Pictures/Pasted%20image%2020261201172840.png)
 
 ---
 # Локальные кластеры (kind, k3s, k3d, minicube)
@@ -99,8 +99,8 @@ sudo chown $USER ~/.kube/config
 \# Теперь работает обычный kubectl
 kubectl get nodes
 
-![[Pasted image 20261201205345.png|541]]
+![Скриншот|541](../DevOps_Lectures/Pictures/Pasted%20image%2020261201205345.png)
 
 ---
-![[Pasted image 20261202091449.png|459]]
-![[Pasted image 20261202091927.png|420]]![[Pasted image 20261202091941.png|484]]![[Pasted image 20261202091954.png|432]]
+![Скриншот|459](../DevOps_Lectures/Pictures/Pasted%20image%2020261202091449.png)
+![Скриншот|420](../DevOps_Lectures/Pictures/Pasted%20image%2020261202091927.png)![Скриншот|484](../DevOps_Lectures/Pictures/Pasted%20image%2020261202091941.png)![Скриншот|432](../DevOps_Lectures/Pictures/Pasted%20image%2020261202091954.png)
