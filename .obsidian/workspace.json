@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/Terraform homework 2.md",
+                "file": "Homeworks/Git.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Terraform homework 2"
+              "title": "Git"
             }
           }
         ]
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 201.5
+    "width": 201.5,
+    "collapsed": true
   },
   "right": {
     "id": "8156013026e88cb6",
@@ -205,6 +206,7 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Homeworks/Terraform homework 2.md",
     "Homeworks/Terraform homework 1.md",
     "Homeworks/7-1-ansible-hw.md",
     "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
@@ -241,7 +243,6 @@
     "DevOps_Lectures/Pictures/Pasted image 20261222173020.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222172218.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222163415.png",
-    "DevOps_Lectures/Pictures/2026-09-16.md",
     "DevOps_Lectures/Виртуализация и облачные решения",
     "DevOps_Lectures/Программирование на Bash",
     "DevOps_Lectures/Сеть, сетевые протоколы",
