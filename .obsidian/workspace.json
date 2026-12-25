@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/Terraform homework 1.md",
+                "file": "Homeworks/Terraform homework 2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Terraform homework 1"
+              "title": "Terraform homework 2"
             }
           }
         ]
@@ -205,6 +205,7 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "Homeworks/Terraform homework 1.md",
     "Homeworks/7-1-ansible-hw.md",
     "DevOps_lectures/Виртуализация и облачные решения/5_Git.md",
     "DevOps_Lectures/Виртуализация и облачные решения/ДЗ - виртуализация QEMU KVM AMD.md",
@@ -241,7 +242,6 @@
     "DevOps_Lectures/Pictures/Pasted image 20261222172218.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222163415.png",
     "DevOps_Lectures/Pictures/2026-09-16.md",
-    "DevOps_Lectures/Автоматизация и CI CD/1_Ansible.md",
     "DevOps_Lectures/Виртуализация и облачные решения",
     "DevOps_Lectures/Программирование на Bash",
     "DevOps_Lectures/Сеть, сетевые протоколы",
