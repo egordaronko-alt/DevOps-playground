@@ -153,7 +153,7 @@ variable "containers" {
 
 ### 5.1. Образы
 
-hcl
+```hcl
 
 resource "docker_image" "nginx" {
   name         = var.containers.nginx.image
@@ -163,6 +163,7 @@ resource "docker_image" "wordpress" {
   name         = var.containers.wordpress.image
   keep_locally = true
 }
+```
 
 - **`docker_image`** — тип ресурса провайдера `kreuzwerker/docker`, означает «образ Docker».
     
