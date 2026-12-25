@@ -58,7 +58,7 @@
 13. Сделайте `git push origin master`.
 
 В качестве ответа добавьте ссылку на этот коммит в ваш md-файл с решением.
-
+[First commit · egordaronko-alt/githome@7d44f94](https://github.com/egordaronko-alt/githome/commit/7d44f94205de2bc37951be5ee8963a0b2672430d)
 ---
 
 ### Задание 2
