@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Homeworks/Git.md",
+                "file": "DevOps_Lectures/Автоматизация и CI CD/4_DevOps. CiCd.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Git"
+              "title": "4_DevOps. CiCd"
             }
           }
         ]
@@ -206,6 +206,12 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_Lectures/Автоматизация и CI CD/3_Terraform.md",
+    "DevOps_Lectures/Автоматизация и CI CD/1_Ansible.md",
+    "DevOps_Lectures/Автоматизация и CI CD/2_Ansible 2.md",
+    "DevOps_Lectures/Автоматизация и CI CD/4_DevOps. CiCd.md",
+    "Homeworks/Git.md",
+    "DevOps_Lectures/Автоматизация и CI CD/3_Terraform — копия.md",
     "DevOps_Lectures/Pictures/Pasted image 20261225221138.png",
     "DevOps_Lectures/Pictures/Pasted image 20261225214018.png",
     "Pasted image 20261225221138.png",
@@ -230,19 +236,13 @@
     "DevOps_Lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
     "DevOps_Lectures/Сеть, сетевые протоколы/4_Транспортный уровень L4 в модели OSI.md",
     "DevOps_Lectures/Сеть, сетевые протоколы/5_NAT.md",
-    "DevOps_Lectures/Сеть, сетевые протоколы/3_Сетевой уровень L3 в модели OSI.md",
-    "DevOps_Lectures/Администрирование ОС Linux/Тестовое задание.md",
-    "DevOps_Lectures/Сеть, сетевые протоколы/1_Теоретические основы сети.md",
-    "DevOps_Lectures/Администрирование ОС Linux/3_Особенности работы с Astra Linux.md",
     "DevOps_Lectures/Pictures/Без названия.base",
-    "DevOps_Lectures/Администрирование ОС Linux/2_Производительность системы.md",
     "DevOps_Lectures/Pictures/Pasted image 20261222221029.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222220343.png",
     "DevOps_Lectures/Pictures/Pasted image 20261223200605.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222203057.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222203711.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222172144.png",
-    "DevOps_Lectures/Pictures/Pasted image 20261222173103.png",
     "DevOps_Lectures/Виртуализация и облачные решения",
     "DevOps_Lectures/Программирование на Bash",
     "DevOps_Lectures/Сеть, сетевые протоколы",

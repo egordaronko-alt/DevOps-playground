@@ -92,7 +92,7 @@
 В качестве ответа прикрепите ссылку на граф коммитов [github.com...ий/network](https://github.com/%D0%B2%D0%B0%D1%88-%D0%BB%D0%BE%D0%B3%D0%B8%D0%BD/%D0%B2%D0%B0%D1%88-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9/network) в ваш md-файл с решением.
 
 Ваш граф комитов должен выглядеть аналогично скриншоту:  
- ![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261225214018.png)
+ ![[Pasted image 20261225214018.png]]
 
 ![](https://u.netology.ru/backend/uploads/markdown_images/image/519123/256180841-e73589cf-7e97-40e5-ac01-d1d55376f1b9.png)
 
@@ -120,7 +120,7 @@
 
 В качестве ответа на задание прикрепите ссылку на граф коммитов [github.com...ий/network](https://github.com/%D0%B2%D0%B0%D1%88-%D0%BB%D0%BE%D0%B3%D0%B8%D0%BD/%D0%B2%D0%B0%D1%88-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B9/network) в ваш md-файл с решением.
 
-![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261225221138.png)
+![[Pasted image 20261225221138.png]]
 
 **Критерии оценки**  
 Это задание **для самостоятельной работы, и оно не будет проверяться экспертом**.  
