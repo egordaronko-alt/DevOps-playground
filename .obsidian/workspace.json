@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DevOps_Lectures/Автоматизация и CI CD/4_DevOps. CiCd.md",
+                "file": "Homeworks/DevOps CI CD.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "4_DevOps. CiCd"
+              "title": "DevOps CI CD"
             }
           }
         ]
@@ -206,10 +206,12 @@
   },
   "active": "1ba78312f8d30f1d",
   "lastOpenFiles": [
+    "DevOps_Lectures/Автоматизация и CI CD/4_DevOps. CiCd.md",
+    "Homeworks/DevOps CI CD.md",
+    "Homeworks/Terraform homework 1 — копия.md",
     "DevOps_Lectures/Автоматизация и CI CD/3_Terraform.md",
     "DevOps_Lectures/Автоматизация и CI CD/1_Ansible.md",
     "DevOps_Lectures/Автоматизация и CI CD/2_Ansible 2.md",
-    "DevOps_Lectures/Автоматизация и CI CD/4_DevOps. CiCd.md",
     "Homeworks/Git.md",
     "DevOps_Lectures/Автоматизация и CI CD/3_Terraform — копия.md",
     "DevOps_Lectures/Pictures/Pasted image 20261225221138.png",
@@ -234,8 +236,6 @@
     "DevOps_Lectures/Программирование на Bash/2_Перенаправление потоков.md",
     "DevOps_Lectures/Сеть, сетевые протоколы/6_IPv6.md",
     "DevOps_Lectures/Сеть, сетевые протоколы/2_Канальный уровень L2 в модели OSI.md",
-    "DevOps_Lectures/Сеть, сетевые протоколы/4_Транспортный уровень L4 в модели OSI.md",
-    "DevOps_Lectures/Сеть, сетевые протоколы/5_NAT.md",
     "DevOps_Lectures/Pictures/Без названия.base",
     "DevOps_Lectures/Pictures/Pasted image 20261222221029.png",
     "DevOps_Lectures/Pictures/Pasted image 20261222220343.png",
