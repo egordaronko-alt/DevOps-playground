@@ -12,10 +12,10 @@
 4. Создайте в jenkins Freestyle Project, подключите получившийся репозиторий к нему и произведите запуск тестов и сборку проекта `go test .` и `docker build .`.
 
 В качестве ответа пришлите скриншоты с настройками проекта и результатами выполнения сборки.
-![[Pasted image 20261230183905.png|675]]
+![Скриншот|675](../DevOps_Lectures/Pictures/Pasted%20image%2020261230183905.png)
 
-![[Pasted image 20261230184006.png|645]]
-![[Pasted image 20261230184036.png|602]]
+![Скриншот|645](../DevOps_Lectures/Pictures/Pasted%20image%2020261230184006.png)
+![Скриншот|602](../DevOps_Lectures/Pictures/Pasted%20image%2020261230184036.png)
 
 ---
 ### Задание 2
@@ -26,8 +26,8 @@
 2. Перепишите сборку из задания 1 на declarative в виде кода.
 
 В качестве ответа пришлите скриншоты с настройками проекта и результатами выполнения сборки.
-![[Pasted image 20261231130056.png|617]]
-![[Pasted image 20261231130535.png|575]]
+![Скриншот|617](../DevOps_Lectures/Pictures/Pasted%20image%2020261231130056.png)
+![Скриншот|575](../DevOps_Lectures/Pictures/Pasted%20image%2020261231130535.png)
 
 ---
 
@@ -41,9 +41,9 @@
 4. Загрузите файл в репозиторий с помощью jenkins.
 
 В качестве ответа пришлите скриншоты с настройками проекта и результатами выполнения сборки.
-![[Pasted image 20261231131745.png|630]]
-![[Pasted image 20261231131815.png|631]]
-![[Pasted image 20261231132041.png]]
+![Скриншот|630](../DevOps_Lectures/Pictures/Pasted%20image%2020261231131745.png)
+![Скриншот|631](../DevOps_Lectures/Pictures/Pasted%20image%2020261231131815.png)
+![Скриншот](../DevOps_Lectures/Pictures/Pasted%20image%2020261231132041.png)
 pipeline {
     agent any
     stages {
@@ -89,7 +89,7 @@ pipeline {
 
 В качестве ответа пришлите скриншоты с настройками проекта и результатами выполнения сборки.
 
-![[Pasted image 20261231132319.png|597]]
+![Скриншот|597](../DevOps_Lectures/Pictures/Pasted%20image%2020261231132319.png)
 Была изменен лишь stage('Upload')
         stage('Upload') {
             steps {
